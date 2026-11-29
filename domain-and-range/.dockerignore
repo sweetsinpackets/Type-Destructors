@@ -1,0 +1,12 @@
+**/*.vo
+**/*.vok
+**/*.vos
+**/*.glob
+**/.*.aux
+**/.lia.cache
+**/CoqMakefile
+**/CoqMakefile.conf
+**/.CoqMakefile.d
+*.tar
+*.tar.gz
+*.zip
